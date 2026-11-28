@@ -16,10 +16,7 @@ extract its single `yomitan.koplugin/` folder into KOReader's `plugins/` directo
 and restart KOReader. Do not install the `jmdict-latest` data release as a plugin.
 
 The metadata and `.koplugin.zip` release layout support Storefront/App Store
-installation and update matching. **Official catalog inclusion is separate and
-has not been requested.** If the plugin is not in your store's catalog, install
-the ZIP manually; do not assume adding a GitHub topic creates a listing.
-See [Storefront compatibility](STOREFRONT.md).
+installation and update matching.
 
 LuaJIT, SQLite and libarchive are provided by KOReader. System curl and KOReader's
 CA bundle are required for downloads and the built-in plugin updater.
